@@ -10,7 +10,7 @@ let colorSwap = 0; //holds value for color blind mode
 let dc1 = "#688f4e"; //default color 1
 let dc2 = "#b1d182"; //default color 2
 let cb1 = "#dee2e6"; //color blind color 1
-let cb2 = "#adb5bd"; //color blind color 2
+let cb2 = "#000000"; //color blind color 2
 title.addEventListener("mouseover", function () {
     if (colorSwap === 0){
       title.style.backgroundColor = dc2;
