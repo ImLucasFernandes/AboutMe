@@ -7,48 +7,52 @@ let title = document.querySelector("#titleSect");
 let body = document.querySelector("#bodySect");
 let colorButton = document.querySelector("#colorBlindButton");
 let colorSwap = 0; //holds value for color blind mode
+let dc1 = "#688f4e"; //default color 1
+let dc2 = "#b1d182"; //default color 2
+let cb1 = "#dee2e6"; //color blind color 1
+let cb2 = "#adb5bd"; //color blind color 2
 title.addEventListener("mouseover", function () {
     if (colorSwap === 0){
-      title.style.backgroundColor = "#b1d182";
-      title.style.color = "#688f4e";
+      title.style.backgroundColor = dc2;
+      title.style.color = dc1;
     }
     else {
-      title.style.backgroundColor = "#dee2e6";
-      title.style.color = "#adb5bd";
+      title.style.backgroundColor = cb1;
+      title.style.color = cb2;
     }
 });
 title.addEventListener("mouseout", function () {
     if (colorSwap === 0 ){
-      title.style.backgroundColor = "#688f4e";
-      title.style.color = "#b1d182";
+      title.style.backgroundColor = dc1;
+      title.style.color = dc2;
     }
     else {      
-      title.style.backgroundColor = "#adb5bd";
-      title.style.color = "#dee2e6";
+      title.style.backgroundColor = cb2;
+      title.style.color = cb1;
     }
 });
 //color blind mode function
 colorButton.addEventListener("click", function () {
   if (colorSwap === 0) {
-     body.style.backgroundColor = "#adb5bd";
-     body.style.color = "#dee2e6";
-     title.style.backgroundColor = "#adb5bd";
-     title.style.color = "#dee2e6";
+     body.style.backgroundColor = cb2;
+     body.style.color = cb1;
+     title.style.backgroundColor = cb2;
+     title.style.color = cb1;
      for (let i = 0; i < sectionList.length; i++) {
-        sectionList[i].style.backgroundColor = "#adb5bd";
-        sectionList[i].style.color = "#dee2e6";
+        sectionList[i].style.backgroundColor = cb2;
+        sectionList[i].style.color = cb1;
      }
      colorSwap = 1;
   }
   else
   {
-     body.style.backgroundColor = "#688f4e";
-     body.style.color = "#b1d182";
-     title.style.backgroundColor = "#688f4e";
-     title.style.color = "#b1d182";
+     body.style.backgroundColor = dc1;
+     body.style.color = dc2;
+     title.style.backgroundColor = dc1;
+     title.style.color = dc2;
      for (let i = 0; i < sectionList.length; i++) {
-         sectionList[i].style.backgroundColor = "#688f4e";
-         sectionList[i].style.color = "#b1d182";
+         sectionList[i].style.backgroundColor = dc1;
+         sectionList[i].style.color = dc2;
      }
      colorSwap = 0;
   }
@@ -60,22 +64,22 @@ let moreInfo = document.querySelector("#moreInfo");
 for (let i = 0; i < sectionList.length; i++) {
     sectionList[i].addEventListener("mouseover", function () { 
         if (colorSwap === 0){
-           sectionList[i].style.backgroundColor = "#b1d182";
-           sectionList[i].style.color = "#688f4e";
+           sectionList[i].style.backgroundColor = dc2;
+           sectionList[i].style.color = dc1;
         }
         else {
-          sectionList[i].style.backgroundColor = "#dee2e6";
-          sectionList[i].style.color = "#adb5bd";
+          sectionList[i].style.backgroundColor = cb1;
+          sectionList[i].style.color = cb2;
         }
     })
     sectionList[i].addEventListener("mouseout", function () { 
        if (colorSwap === 0 ){
-          sectionList[i].style.backgroundColor = "#688f4e";
-          sectionList[i].style.color = "#b1d182";
+          sectionList[i].style.backgroundColor = dc1;
+          sectionList[i].style.color = dc2;
         }
         else {      
-          sectionList[i].style.backgroundColor = "#adb5bd";
-          sectionList[i].style.color = "#dee2e6";
+          sectionList[i].style.backgroundColor = cb2;
+          sectionList[i].style.color = cb1;
         }
     })
     //currently have no experience with database development but convert to get/pull request after
