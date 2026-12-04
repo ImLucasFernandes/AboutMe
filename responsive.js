@@ -51,12 +51,24 @@ let explanationSection = document.querySelector("#explanationSect");
 let moreInfo = document.querySelector("#moreInfo");
 for (let i = 0; i < sectionList.length; i++) {
     sectionList[i].addEventListener("mouseover", function () { 
-        sectionList[i].style.backgroundColor = "#b1d182";
-        sectionList[i].style.color = "#688f4e";   
+        if (colorSwap === 0){
+           sectionList[i].style.backgroundColor = "#b1d182";
+           sectionList[i].style.color = "#688f4e";
+        }
+        else {
+          sectionList[i].style.backgroundColor = "#dee2e6";
+          sectionList[i].style.color = "#adb5bd";
+        }
     })
     sectionList[i].addEventListener("mouseout", function () { 
-        sectionList[i].style.backgroundColor = "#688f4e";
-        sectionList[i].style.color = "#b1d182";  
+       if (colorSwap === 0 ){
+          sectionList[i].style.backgroundColor = "#688f4e";
+          sectionList[i].style.color = "#b1d182";
+        }
+        else {      
+          sectionList[i].style.backgroundColor = "#adb5bd";
+          sectionList[i].style.color = "#dee2e6";
+        }
     })
     //currently have no experience with database development but convert to get/pull request after
     sectionList[i].addEventListener("click", function () {
