@@ -4,6 +4,7 @@
  */
 //responsive title with mouse events
 let title = document.querySelector("#titleSect");
+let body = document.querySelector("#bodySect");
 title.addEventListener("mouseover", function () {
     title.style.backgroundColor = "#b1d182";
     title.style.color = "#688f4e";
