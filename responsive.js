@@ -34,6 +34,10 @@ colorButton.addEventListener("click", function () {
      body.style.color = "#dee2e6";
      title.style.backgroundColor = "#adb5bd";
      title.style.color = "#dee2e6";
+     for (let i = 0; i < sectionList.length; i++) {
+        sectionList[i].style.backgroundColor = "#adb5bd";
+        sectionList[i].style.color = "#dee2e6";
+     }
      colorSwap = 1;
   }
   else
@@ -42,6 +46,10 @@ colorButton.addEventListener("click", function () {
      body.style.color = "#b1d182";
      title.style.backgroundColor = "#688f4e";
      title.style.color = "#b1d182";
+     for (let i = 0; i < sectionList.length; i++) {
+         sectionList[i].style.backgroundColor = "#688f4e";
+         sectionList[i].style.color = "#b1d182";
+     }
      colorSwap = 0;
   }
 });
