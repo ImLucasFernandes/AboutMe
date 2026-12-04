@@ -19,7 +19,7 @@ let explanationSection = document.querySelector("#explanationSect");
 let moreInfo = document.querySelector("#moreInfo");
 for (let i = 0; i < sectionList.length; i++) {
     sectionList[i].addEventListener("mouseover", function () { 
-        sectionList[i].style.backgroundColor = "#b1d182";";
+        sectionList[i].style.backgroundColor = "#b1d182";
         sectionList[i].style.color = "#688f4e";   
     })
     sectionList[i].addEventListener("mouseout", function () { 
