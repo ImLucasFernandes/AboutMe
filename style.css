@@ -49,6 +49,8 @@ li
     border-bottom-left-radius: 35px;
     border-bottom-right-radius: 35px;
     border: 1px solid black;
+    background-color: #adb5bd;
+    color: #dee2e6;
 }
 #titleSect {
     border: 1px solid black;
