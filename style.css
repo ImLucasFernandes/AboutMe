@@ -30,7 +30,7 @@ h4
 svg {
     border: 1px solid black;
 }
-li, #colorBlindButton
+li 
 {
     margin: 5%;
     padding-left: 2%;
@@ -39,7 +39,17 @@ li, #colorBlindButton
     border-bottom-left-radius: 35px;
     border-bottom-right-radius: 35px;
     text-align: center;
-}  
+}
+#colorBlindButton
+{
+    margin: 5%;
+    padding-left: 2%;
+    border-top-left-radius: 35px;
+    border-top-right-radius: 35px;
+    border-bottom-left-radius: 35px;
+    border-bottom-right-radius: 35px;
+    border: 1px solid black;
+}
 #titleSect {
     border: 1px solid black;
     border-top-left-radius: 35px;
