@@ -5,6 +5,7 @@
 //responsive title with mouse events
 let title = document.querySelector("#titleSect");
 let body = document.querySelector("#bodySect");
+let colorButton = document.querySelector("#colorBlindButton");
 let colorSwap = 0; //holds value for color blind mode
 title.addEventListener("mouseover", function () {
     title.style.backgroundColor = "#b1d182";
@@ -15,7 +16,7 @@ title.addEventListener("mouseout", function () {
     title.style.color = "#b1d182";
 });
 //color blind mode function
-body.addEventListener("click", function () {
+colorButton.addEventListener("click", function () {
   if (colorSwap === 0) {
      body.style.backgroundColor = "#adb5bd";
      body.style.color = "#dee2e6";
