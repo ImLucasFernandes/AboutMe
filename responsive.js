@@ -20,12 +20,16 @@ colorButton.addEventListener("click", function () {
   if (colorSwap === 0) {
      body.style.backgroundColor = "#adb5bd";
      body.style.color = "#dee2e6";
+     title.style.backgroundColor = "#adb5db";
+     title.style.color = "#dee2e6";
      colorSwap = 1;
   }
   else
   {
      body.style.backgroundColor = "#688f4e";
      body.style.color = "#b1d182";
+     title.style.backgroundColor = "#688f4e";
+     title.style.color = "#b1d182";
      colorSwap = 0;
   }
 });
