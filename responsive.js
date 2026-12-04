@@ -8,19 +8,31 @@ let body = document.querySelector("#bodySect");
 let colorButton = document.querySelector("#colorBlindButton");
 let colorSwap = 0; //holds value for color blind mode
 title.addEventListener("mouseover", function () {
-    title.style.backgroundColor = "#b1d182";
-    title.style.color = "#688f4e";
+    if (colorSwap === 0){
+      title.style.backgroundColor = "#b1d182";
+      title.style.color = "#688f4e";
+    }
+    else {
+      title.style.backgroundColor = "#dee2e6";
+      title.style.color = "#adb5bd";
+    }
 });
 title.addEventListener("mouseout", function () {
-    title.style.backgroundColor = "#688f4e";
-    title.style.color = "#b1d182";
+    if (colorSwap === 0 ){
+      title.style.backgroundColor = "#688f4e";
+      title.style.color = "#b1d182";
+    }
+    else {      
+      title.style.backgroundColor = "#adb5bd";
+      title.style.color = "#dee2e6";
+    }
 });
 //color blind mode function
 colorButton.addEventListener("click", function () {
   if (colorSwap === 0) {
      body.style.backgroundColor = "#adb5bd";
      body.style.color = "#dee2e6";
-     title.style.backgroundColor = "#adb5db";
+     title.style.backgroundColor = "#adb5bd";
      title.style.color = "#dee2e6";
      colorSwap = 1;
   }
