@@ -19,12 +19,12 @@ let explanationSection = document.querySelector("#explanationSect");
 let moreInfo = document.querySelector("#moreInfo");
 for (let i = 0; i < sectionList.length; i++) {
     sectionList[i].addEventListener("mouseover", function () { 
-        sectionList[i].style.backgroundColor = "rgb(0,92,142)";
-        sectionList[i].style.color = "rgb(149, 216, 255)";   
+        sectionList[i].style.backgroundColor = "#b1d182";";
+        sectionList[i].style.color = "#688f4e";   
     })
     sectionList[i].addEventListener("mouseout", function () { 
-        sectionList[i].style.backgroundColor = "rgb(96, 197, 255)";
-        sectionList[i].style.color = "rgb(0,92,142)";  
+        sectionList[i].style.backgroundColor = "#688f4e";
+        sectionList[i].style.color = "#b1d182";  
     })
     //currently have no experience with database development but convert to get/pull request after
     sectionList[i].addEventListener("click", function () {
