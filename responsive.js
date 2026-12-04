@@ -5,6 +5,7 @@
 //responsive title with mouse events
 let title = document.querySelector("#titleSect");
 let body = document.querySelector("#bodySect");
+let colorSwap = 0; //holds value for color blind mode
 title.addEventListener("mouseover", function () {
     title.style.backgroundColor = "#b1d182";
     title.style.color = "#688f4e";
@@ -13,7 +14,20 @@ title.addEventListener("mouseout", function () {
     title.style.backgroundColor = "#688f4e";
     title.style.color = "#b1d182";
 });
-
+//color blind mode function
+body.addEventListener("click", function () {
+  if (colorSwap === 0) {
+     body.style.backgroundColor = "#adb5bd";
+     body.style.color = "#dee2e6";
+     colorSwap = 1;
+  }
+  else
+  {
+     body.style.backgroundColor = "#688f4e";
+     body.style.color = "#b1d182";
+     colorSwap = 0;
+  }
+});
 //creates a list of key terms and adds a click event to each one
 let sectionList = document.querySelectorAll("#webDesign, #JS, #CSS, #JAVA, #cSharp, #python, #SQL, #PHP");
 let explanationSection = document.querySelector("#explanationSect");
