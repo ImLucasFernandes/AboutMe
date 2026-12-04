@@ -5,12 +5,12 @@
 //responsive title with mouse events
 let title = document.querySelector("#titleSect");
 title.addEventListener("mouseover", function () {
-    title.style.backgroundColor = "rgb(96, 197, 255)";
-    title.style.color = "rgb(0,92,142)";
+    title.style.backgroundColor = "#b1d182";
+    title.style.color = "#688f4e";
 });
 title.addEventListener("mouseout", function () {
-    title.style.backgroundColor = "rgb(0,92,142)";
-    title.style.color = "rgb(149, 216, 255)";
+    title.style.backgroundColor = "#688f4e";
+    title.style.color = "#b1d182";
 });
 
 //creates a list of key terms and adds a click event to each one
